@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" font-family="'Fira Code','JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace">
+  <defs>
+    <pattern id="fine" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern>
+    <pattern id="bold" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity=".12"/></pattern>
+  </defs>
+  <style>
+    .draw{stroke-dasharray:1000;stroke-dashoffset:0;animation:draw 2.4s ease-out both}
+    @keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+    @media (prefers-reduced-motion:reduce){.draw{animation:none}}
+  </style>
+  <rect width="1000" height="360" rx="10" fill="#0b3a66"/>
+  <rect width="1000" height="360" rx="10" fill="url(#fine)"/>
+  <rect width="1000" height="360" rx="10" fill="url(#bold)"/>
+  <rect x="16" y="16" width="968" height="328" fill="none" stroke="#dbeafe" stroke-opacity=".7" stroke-width="1.5"/>
+
+  <text x="56" y="86" font-size="14" letter-spacing="4" fill="#93c5fd">SHEET 01 — THE BUILDER</text>
+  <text x="54" y="146" font-size="46" font-weight="700" fill="#ffffff">Shaharyar Shakir</text>
+  <path class="draw" d="M56 168H590" stroke="#fbbf24" stroke-width="3" fill="none"/>
+  <path d="M56 160V176M590 160V176" stroke="#fbbf24" stroke-width="2"/>
+  <text x="56" y="210" font-size="24" font-weight="700" fill="#fbbf24">Digital Craftsman (Developer)</text>
+  <text x="56" y="248" font-size="16" fill="#dbeafe">CS Student · Software Engineer · Full-Stack</text>
+
+  <g fill="none" stroke="#dbeafe" stroke-width="2" stroke-linejoin="round">
+    <path class="draw" d="M810 62L892 108L810 154L728 108Z"/>
+    <path class="draw" d="M728 108V200L810 246V154"/>
+    <path class="draw" d="M810 246L892 200V108"/>
+    <path d="M810 62V154M728 200L810 154L892 200" stroke-opacity=".35" stroke-dasharray="5 6"/>
+  </g>
+  <g stroke="#93c5fd" stroke-width="1.2" fill="none">
+    <path d="M706 108V200M700 108H712M700 200H712"/>
+    <path d="M718 218L800 264M722 211L714 225M804 257L796 271"/>
+  </g>
+  <g font-size="13" fill="#93c5fd">
+    <text x="694" y="158" text-anchor="end">build</text>
+    <text x="748" y="262" text-anchor="end">learn</text>
+    <text x="902" y="158">ship</text>
+  </g>
+
+  <g stroke="#dbeafe" stroke-opacity=".7" stroke-width="1.5" fill="none">
+    <path d="M16 292H984M360 292V344M690 292V344"/>
+  </g>
+  <g font-size="11" letter-spacing="2" fill="#93c5fd">
+    <text x="32" y="312">PROJECT</text><text x="376" y="312">STATUS</text><text x="706" y="312">METHOD</text>
+  </g>
+  <g font-size="15" fill="#ffffff">
+    <text x="32" y="334">my own digital world</text><text x="376" y="334">always under construction</text><text x="706" y="334">one step at a time</text>
+  </g>
+</svg>
