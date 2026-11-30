@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" font-family="'Fira Code','JetBrains Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="16">
+  <style>
+    .l{animation:in .3s ease-out both}
+    @keyframes in{from{opacity:0}to{opacity:1}}
+    .c{animation:blink 1.1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.l,.c{animation:none}}
+  </style>
+  <rect x="1" y="1" width="998" height="268" rx="10" fill="#072a4a" stroke="#dbeafe" stroke-opacity=".7" stroke-width="1.5"/>
+  <path d="M1 40H999" stroke="#dbeafe" stroke-opacity=".4"/>
+  <text x="32" y="26" font-size="12" letter-spacing="3" fill="#93c5fd">SHEET 02 — TERMINAL</text>
+  <text class="l" style="animation-delay:0.0s" x="32" y="76" xml:space="preserve"><tspan fill="#fbbf24">❯ </tspan><tspan fill="#ffffff">whoami</tspan></text>
+  <text class="l" style="animation-delay:0.6s" x="32" y="104" xml:space="preserve"><tspan fill="#93c5fd">digital craftsman · CS student · developer</tspan></text>
+  <text class="l" style="animation-delay:1.2s" x="32" y="132" xml:space="preserve"><tspan fill="#fbbf24">❯ </tspan><tspan fill="#ffffff">ls ./workbench</tspan></text>
+  <text class="l" style="animation-delay:1.8s" x="32" y="160" xml:space="preserve"><tspan fill="#93c5fd">crux/   mobile_apps/   shakir-portfolio/   lsbtw/</tspan></text>
+  <text class="l" style="animation-delay:2.4s" x="32" y="188" xml:space="preserve"><tspan fill="#fbbf24">❯ </tspan><tspan fill="#ffffff">cat today.txt</tspan></text>
+  <text class="l" style="animation-delay:3.0s" x="32" y="216" xml:space="preserve"><tspan fill="#93c5fd">learning DevOps, MLOps and how things work underneath</tspan></text>
+  <text x="32" y="244" fill="#fbbf24">❯</text>
+  <rect class="c" x="52" y="230" width="10" height="18" fill="#fbbf24"/>
+</svg>

@@ -10,9 +10,11 @@
 
 </div>
 
-## 👋 Hello
+##  Hello
 
 I'm a programmer, CS student and developer **building my own version of the digital world, one step at a time**. Curiosity sets the direction, hard problems keep it interesting, and every project is a chance to get a little better at the craft.
+
+<img src="terminal.svg" width="100%" alt="Terminal: digital craftsman, CS student and developer. Working on crux, mobile_apps, shakir-portfolio and lsbtw. Learning DevOps, MLOps and how things work underneath." />
 
 ## 📐 On the drafting table
 
@@ -48,6 +50,10 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ShaharyarShakir&show_icons=true&theme=transparent&hide_border=true&title_color=d97706&icon_color=d97706&text_color=3b82f6" alt="GitHub stats" />
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ShaharyarShakir&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=d97706&icon_color=d97706&text_color=3b82f6" alt="Top languages" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ShaharyarShakir&theme=transparent&hide_border=true&ring=D97706&fire=D97706&currStreakLabel=D97706&currStreakNum=3B82F6&sideNums=3B82F6&sideLabels=3B82F6&dates=64748B" alt="GitHub contribution streak: current and longest streak in days" />
 
 </div>
 
