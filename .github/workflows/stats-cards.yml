@@ -11,13 +11,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Draw the stat cards
-        run: python3 scripts/generate_stats.py
+        run: |
+          # Prefer a personal token (it can see private repos). Stored tokens
+          # expire, so check each one and fall back to the built-in token.
+          export INCLUDE_PRIVATE=false
+          for T in "$STATS_TOKEN" "$GH_TOKEN"; do
+            [ -n "$T" ] || continue
+            if curl -sf -H "Authorization: Bearer $T" https://api.github.com/user >/dev/null; then
+              export GITHUB_TOKEN="$T" INCLUDE_PRIVATE=true
+              break
+            fi
+            echo "::warning::a stored token is invalid or expired, skipping it"
+          done
+          export GITHUB_TOKEN="${GITHUB_TOKEN:-$BUILTIN_TOKEN}"
+          python3 scripts/generate_stats.py
         env:
-          # A personal token that can read your private repos (STATS_TOKEN, else
-          # the existing GH_TOKEN). Without one, the built-in token only sees
-          # public data and the cards fall back to public numbers.
-          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
-          INCLUDE_PRIVATE: ${{ secrets.STATS_TOKEN != '' || secrets.GH_TOKEN != '' }}
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          BUILTIN_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
       - name: Commit if changed
         run: |
