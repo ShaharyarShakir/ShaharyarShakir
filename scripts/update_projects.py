@@ -15,7 +15,14 @@ import urllib.request
 
 START, END = "<!-- LIVE-PROJECTS:START -->", "<!-- LIVE-PROJECTS:END -->"
 COUNT = 5
-SKIP = {"ShaharyarShakir"}  # the profile repo itself
+# The profile repo itself, plus collections of small exercises and personal
+# config: the table is for single, finished-looking projects only.
+SKIP = {
+    "ShaharyarShakir", "200-projects", "mobile_apps", "devops-practice",
+    "30-day-30-devops-projects", "ai-engineering", "roadmap.sh-solutions",
+    "dotfiles", "dotfiles-devpod", "nixos", "jenkins-shared-libraries",
+    "jenkinspiplinedemo",
+}
 
 user = sys.argv[1] if len(sys.argv) > 1 else os.environ["GITHUB_REPOSITORY_OWNER"]
 req = urllib.request.Request(
