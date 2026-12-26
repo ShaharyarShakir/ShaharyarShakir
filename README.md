@@ -13,7 +13,7 @@
 
 AI-native developer **building my own version of the digital world, one step at a time**. I run NixOS, and I study security and ethical hacking on the side.
 
-<img src="terminal.svg" width="100%" alt="Terminal: digital craftsman, CS student and AI-native developer. Working on devops-lab, signoff, vmgen and shakir-portfolio. Building DevOps and AI tools, learning how things work underneath." />
+<img src="terminal.svg" width="100%" alt="Terminal: digital craftsman, CS student and AI-native developer. Working on shakir-portfolio, signoff, devops-lab and vmgen. Building DevOps and AI tools, learning how things work underneath." />
 
 ## 📐 On the drafting table
 
@@ -28,9 +28,10 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 <!-- LIVE-PROJECTS:START -->
 | Project | What it is | Language | Last push |
 | :--- | :--- | :--- | :--- |
-| [**devops-lab**](https://github.com/ShaharyarShakir/devops-lab) | Learn DevOps on your own Linux machine: real tools, hands-on break-and-fix exercises, no cloud account and... | Go | 2026-12-26 |
+| [**shakir-portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) | A portfolio using sveltekit | Svelte | 2026-12-26 |
 | [**signoff**](https://github.com/ShaharyarShakir/signoff) | Demo support agent for a fictional online shop | Python | 2026-12-26 |
-| [**shakir-portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) | A portfolio using sveltekit | Svelte | 2026-12-25 |
+| [**devops-lab**](https://github.com/ShaharyarShakir/devops-lab) | Learn DevOps on your own Linux machine: real tools, hands-on break-and-fix exercises, no cloud account and... | Go | 2026-12-26 |
+| [**vmgen**](https://github.com/ShaharyarShakir/vmgen) | A small Debian machine for each project, ready in seconds | Go | 2026-12-26 |
 | [**crux**](https://github.com/ShaharyarShakir/crux) | A package manager for C/C++ | Rust | 2026-12-25 |
 <!-- LIVE-PROJECTS:END -->
 
