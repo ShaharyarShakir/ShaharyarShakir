@@ -22,6 +22,20 @@ I'm a programmer, CS student and developer **building my own version of the digi
 
 Source-first and deterministic, written in **Rust**. It brings semantic versioning, lockfiles, reproducible builds and a Git-backed package registry to C and C++ projects.
 
+### 🔴 Currently building
+
+<sub>Updated automatically every day from my most recently pushed public repositories.</sub>
+
+<!-- LIVE-PROJECTS:START -->
+| Project | What it is | Language | Last push |
+| :--- | :--- | :--- | :--- |
+| [**devops-lab**](https://github.com/ShaharyarShakir/devops-lab) | Learn DevOps on your own Linux machine: real tools, hands-on break-and-fix exercises, no cloud account and... | Go | 2026-12-26 |
+| [**signoff**](https://github.com/ShaharyarShakir/signoff) | Demo support agent for a fictional online shop | Python | 2026-12-26 |
+| [**vmgen**](https://github.com/ShaharyarShakir/vmgen) | A small Debian machine for each project, ready in seconds | Go | 2026-12-26 |
+| [**shakir-portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) | A portfolio using sveltekit | Svelte | 2026-12-25 |
+| [**crux**](https://github.com/ShaharyarShakir/crux) | A package manager for C/C++ | Rust | 2026-12-25 |
+<!-- LIVE-PROJECTS:END -->
+
 ## 🏗️ Things I've built
 
 | Build | What it is | Materials |
@@ -29,6 +43,8 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 | [**YouTube Sentiment Analysis**](https://github.com/ShaharyarShakir/youtube-sentiment-analysis) | MLOps pipeline, model API and a Chrome extension that analyses video comments | Python, FastAPI, DVC, MLflow |
 | [**Developer Portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) · [live](https://portfolio.shaharyarshakir.workers.dev/) | 3D space scene, project showcase, timeline and blog | SvelteKit, Three.js, TypeScript |
 | [**Mobile Apps**](https://github.com/ShaharyarShakir/mobile_apps) | Chat, on-device LLM, streaming, RSS reader and more | React Native, Expo |
+| [**vmgen**](https://github.com/ShaharyarShakir/vmgen) | A small Debian machine for each project, ready in seconds | Go |
+| [**os-ml**](https://github.com/ShaharyarShakir/os-ml) | How much an operating system costs ML inference: the same C engine on Linux, a Linux VM and a bare-metal kernel | C, Python |
 | [**lsbtw**](https://github.com/ShaharyarShakir/lsbtw) | The Unix `ls` command, reimplemented | C |
 | [**200 Projects**](https://github.com/ShaharyarShakir/200-projects) | A growing practice yard across many stacks | JavaScript, TypeScript |
 
