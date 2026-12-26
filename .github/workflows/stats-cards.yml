@@ -1,0 +1,29 @@
+name: stats-cards
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 0 * * *" # daily, after the devcard and projects jobs
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the stat cards
+        run: python3 scripts/generate_stats.py
+        env:
+          # A personal token that can read your private repos (STATS_TOKEN, else
+          # the existing GH_TOKEN). Without one, the built-in token only sees
+          # public data and the cards fall back to public numbers.
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GH_TOKEN || secrets.GITHUB_TOKEN }}
+          INCLUDE_PRIVATE: ${{ secrets.STATS_TOKEN != '' || secrets.GH_TOKEN != '' }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+      - name: Commit if changed
+        run: |
+          git add assets/stats.svg assets/langs.svg assets/streak.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh stat cards"
+          git push

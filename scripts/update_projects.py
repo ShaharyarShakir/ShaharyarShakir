@@ -30,6 +30,7 @@ with urllib.request.urlopen(req, timeout=30) as r:
     repos = json.load(r)
 
 rows = []
+names = []
 for repo in repos:
     if repo["fork"] or repo["archived"] or repo["private"] or repo["name"] in SKIP:
         continue
@@ -39,6 +40,7 @@ for repo in repos:
         desc = first if 20 < len(first) <= 110 else desc[:107].rstrip() + "..."
     desc = desc.replace("|", "\\|")
     lang = repo["language"] or "-"
+    names.append(repo["name"])
     rows.append(
         f"| [**{repo['name']}**]({repo['html_url']}) | {desc or '—'} | {lang} | {repo['pushed_at'][:10]} |"
     )
@@ -61,6 +63,26 @@ pattern = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
 if not pattern.search(text):
     sys.exit("README.md has no LIVE-PROJECTS markers")
 new = pattern.sub(lambda _m: block, text)
+# The terminal picture shows the four newest repos on its `ls ./workbench` line,
+# and the README's alt text for it is kept in step.
+shown = names[:4]
+ls_line = "   ".join(f"{n}/" for n in shown)
+new = re.sub(
+    r"(Working on )[^.]*(\. Building)",
+    lambda m: m.group(1) + ", ".join(shown[:-1]) + " and " + shown[-1] + m.group(2),
+    new,
+)
+with open("terminal.svg", encoding="utf-8") as f:
+    svg = f.read()
+svg_new = re.sub(
+    r'(ls \./workbench</tspan></text>\s*<text[^>]*>\s*<tspan fill="#93c5fd">)[^<]*(</tspan>)',
+    lambda m: m.group(1) + ls_line + m.group(2),
+    svg,
+)
+if svg_new != svg:
+    with open("terminal.svg", "w", encoding="utf-8") as f:
+        f.write(svg_new)
+    print("terminal.svg updated")
 if new != text:
     open(path, "w", encoding="utf-8").write(new)
     print("README updated")

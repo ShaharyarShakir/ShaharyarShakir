@@ -18,7 +18,7 @@
   <path class="draw" d="M56 168H590" stroke="#fbbf24" stroke-width="3" fill="none"/>
   <path d="M56 160V176M590 160V176" stroke="#fbbf24" stroke-width="2"/>
   <text x="56" y="210" font-size="24" font-weight="700" fill="#fbbf24">Digital Craftsman (Developer)</text>
-  <text x="56" y="248" font-size="16" fill="#dbeafe">CS Student · Software Engineer · Full-Stack</text>
+  <text x="56" y="248" font-size="16" fill="#dbeafe">CS Student · AI Engineer · DevOps</text>
 
   <g fill="none" stroke="#dbeafe" stroke-width="2" stroke-linejoin="round">
     <path class="draw" d="M810 62L892 108L810 154L728 108Z"/>
