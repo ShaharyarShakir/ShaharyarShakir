@@ -41,7 +41,6 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 | :--- | :--- | :--- |
 | [**YouTube Sentiment Analysis**](https://github.com/ShaharyarShakir/youtube-sentiment-analysis) | MLOps pipeline, model API and a Chrome extension that analyses video comments | Python, FastAPI, DVC, MLflow |
 | [**Developer Portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) · [live](https://portfolio.shaharyarshakir.workers.dev/) | 3D space scene, project showcase, timeline and blog | SvelteKit, Three.js, TypeScript |
-| [**vmgen**](https://github.com/ShaharyarShakir/vmgen) | A small Debian machine for each project, ready in seconds | Go |
 | [**os-ml**](https://github.com/ShaharyarShakir/os-ml) | How much an operating system costs ML inference: the same C engine on Linux, a Linux VM and a bare-metal kernel | C, Python |
 | [**lsbtw**](https://github.com/ShaharyarShakir/lsbtw) | The Unix `ls` command, reimplemented | C |
 
