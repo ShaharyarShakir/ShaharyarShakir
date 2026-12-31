@@ -28,7 +28,7 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 <!-- LIVE-PROJECTS:START -->
 | Project | What it is | Language | Last push |
 | :--- | :--- | :--- | :--- |
-| [**sprue**](https://github.com/ShaharyarShakir/sprue) | — | Rust | 2026-12-29 |
+| [**sprue**](https://github.com/ShaharyarShakir/sprue) | — | Rust | 2026-12-30 |
 | [**llmux**](https://github.com/ShaharyarShakir/llmux) | Self-hosted, OpenAI-compatible LLM gateway that routes requests to Google Colab GPUs or a local Ollama mode... | Python | 2026-12-29 |
 | [**signoff**](https://github.com/ShaharyarShakir/signoff) | Demo support agent for a fictional online shop | Python | 2026-12-28 |
 | [**shakir-portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) | A portfolio using sveltekit | Svelte | 2026-12-27 |
