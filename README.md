@@ -13,7 +13,7 @@
 
 AI-native developer **building my own version of the digital world, one step at a time**. I run NixOS, and I study security and ethical hacking on the side.
 
-<img src="terminal.svg" width="100%" alt="Terminal: digital craftsman, CS student and AI-native developer. Working on llmux, sprue, signoff and shakir-portfolio. Building DevOps and AI tools, learning how things work underneath." />
+<img src="terminal.svg" width="100%" alt="Terminal: digital craftsman, CS student and AI-native developer. Working on sprue, llmux, signoff and shakir-portfolio. Building DevOps and AI tools, learning how things work underneath." />
 
 ## 📐 On the drafting table
 
@@ -28,8 +28,8 @@ Source-first and deterministic, written in **Rust**. It brings semantic versioni
 <!-- LIVE-PROJECTS:START -->
 | Project | What it is | Language | Last push |
 | :--- | :--- | :--- | :--- |
-| [**llmux**](https://github.com/ShaharyarShakir/llmux) | Self-hosted, OpenAI-compatible LLM gateway that routes requests to Google Colab GPUs or a local Ollama mode... | Python | 2026-12-31 |
-| [**sprue**](https://github.com/ShaharyarShakir/sprue) | Turn one TOML file into a custom NixOS installer ISO. Rust + GPUI desktop app with VM boot and install tests. | Rust | 2026-12-31 |
+| [**sprue**](https://github.com/ShaharyarShakir/sprue) | Turn one TOML file into a custom NixOS installer ISO. Rust + GPUI desktop app with VM boot and install tests. | Rust | 2027-01-01 |
+| [**llmux**](https://github.com/ShaharyarShakir/llmux) | Self-hosted, OpenAI-compatible LLM gateway that routes requests to Google Colab GPUs or a local Ollama mode... | Python | 2027-01-01 |
 | [**signoff**](https://github.com/ShaharyarShakir/signoff) | Demo support agent for a fictional online shop | Python | 2026-12-28 |
 | [**shakir-portfolio**](https://github.com/ShaharyarShakir/shakir-portfolio) | A portfolio using sveltekit | Svelte | 2026-12-27 |
 | [**vmgen**](https://github.com/ShaharyarShakir/vmgen) | A small Debian machine for each project, ready in seconds | Go | 2026-12-26 |
